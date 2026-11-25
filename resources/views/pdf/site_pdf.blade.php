@@ -97,8 +97,7 @@
                     
                   
                      <tr>
-                      <th colspan="2" style="background-color: #D3D3D3; color: black; font-size: 5px;">ANTIMICROBIAL SUSCEPTIBILITY TEST (AST) RESULTS</th>
-                      <th colspan="15"></th>
+                      <th colspan="17" style="background-color: #D3D3D3; color: black;">ANTIMICROBIAL SUSCEPTIBILITY TEST (AST) RESULTS</th>
                     </tr>
                     <tr align="center">
                       <td colspan="6" rowspan="5" align="center"> Date of Testing : {{ isset($isolate->site_isolate->date_of_susceptibility) ? $isolate->site_isolate->date_of_susceptibility->format('m/d/Y') : '' }}</td>
@@ -264,11 +263,12 @@
 
                       <tr>
                         <th colspan="2" style="background-color: #D3D3D3; color: black;">LABORATORY PERSONNEL</th>
-                        <td colspan="3">Name of Staff: {{ $isolate->site_isolate->laboratory_personnel }}</td>
-                        <td colspan="4">Email Address: {{ $isolate->site_isolate->laboratory_personnel_email }}</td>
-                        <td colspan="4">Contact Number: {{ $isolate->site_isolate->laboratory_personnel_contact }}</td>
-                        <td colspan="4">Date Accomplished: {{ isset($isolate->site_isolate->date_accomplished) ? $isolate->site_isolate->date_accomplished->format('m/d/Y') : '' }}</td>
+                        <td colspan="3">Name of Staff: <br> {{ $isolate->site_isolate->laboratory_personnel }}</td>
+                        <td colspan="4">Email Address: <br> {{ $isolate->site_isolate->laboratory_personnel_email }}</td>
+                        <td colspan="4">Contact Number: <br> {{ $isolate->site_isolate->laboratory_personnel_contact }}</td>
+                        <td colspan="4">Date Accomplished: <br> {{ isset($isolate->site_isolate->date_accomplished) ? $isolate->site_isolate->date_accomplished->format('m/d/Y') : '' }}</td>
                       </tr>
+                      
                       <tr>
                         <td colspan="17">Notes: {{ $isolate->site_isolate->notes }}</td>
                       </tr>

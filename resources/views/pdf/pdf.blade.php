@@ -102,8 +102,7 @@
                     
                   
                      <tr>
-                      <th colspan="6" style="background-color: #D3D3D3; color: black;">ANTIMICROBIAL SUSCEPTIBILITY TEST (AST) RESULTS</th>
-                      <th colspan="11"></th>
+                      <th colspan="17" style="background-color: #D3D3D3; color: black;">ANTIMICROBIAL SUSCEPTIBILITY TEST (AST) RESULTS</th>
                     </tr>
                     <tr align="center">
                       <td colspan="6" rowspan="5" align="center"> Date of Testing : {{ isset($isolate->site_isolate->date_of_susceptibility) ? $isolate->site_isolate->date_of_susceptibility->format('m/d/Y') : '' }} <br>  <b>{{ $isolate->hospital->hospital_code }}</b> </td>
@@ -112,7 +111,6 @@
                       <td>CFM</td>
                       <td>CIP</td>
                       <td>CRO</td>
-                
                       <td>GEN</td>
                       <td>NAL*</td>
                       <td>SPT</td>
@@ -125,7 +123,6 @@
                       <td> {{ isset($isolate->site_isolate->cfm_disk) ? $isolate->site_isolate->cfm_disk  : '' }}</td>
                       <td>{{ isset($isolate->site_isolate->cip_disk) ? $isolate->site_isolate->cip_disk  : '' }}</td>
                       <td> {{ isset($isolate->site_isolate->cro_disk) ? $isolate->site_isolate->cro_disk  : '' }}</td>
-                     
                       <td> {{ isset($isolate->site_isolate->gen_disk) ? $isolate->site_isolate->gen_disk  : '' }}</td>
                       <td> {{ isset($isolate->site_isolate->nal_disk) ? $isolate->site_isolate->nal_disk  : '' }}</td>
                       <td> {{ isset($isolate->site_isolate->spt_disk) ? $isolate->site_isolate->spt_disk  : '' }}</td>
@@ -145,16 +142,15 @@
                       <td>{{ isset($isolate->site_isolate->tcy_disk_ris) ? $isolate->site_isolate->tcy_disk_ris  : '' }}</td>
                     </tr>
                     <tr align="center">
-                      <td rowspan="2" colspan="3">MIC (ug/ml)</td>
-                      <td>{{ isset($isolate->site_isolate->azm_mic) ? $isolate->site_isolate->azm_mic  : '' }}</td>
-                      <td>{{ isset($isolate->site_isolate->cfm_mic) ? $isolate->site_isolate->cfm_mic  : '' }}</td>
-                      <td>{{ isset($isolate->site_isolate->cip_mic) ? $isolate->site_isolate->cip_mic  : '' }}</td>
-                      <td> {{ isset($isolate->site_isolate->cro_mic) ? $isolate->site_isolate->cro_mic  : '' }}</td>
-                    
-                      <td>{{ isset($isolate->site_isolate->gen_mic) ? $isolate->site_isolate->gen_mic  : '' }}</td>
-                      <td>{{ isset($isolate->site_isolate->nal_mic) ? $isolate->site_isolate->nal_mic  : '' }}</td>
-                      <td>{{ isset($isolate->site_isolate->spt_mic) ? $isolate->site_isolate->spt_mic  : '' }}</td>
-                      <td>{{ isset($isolate->site_isolate->tcy_mic) ? $isolate->site_isolate->tcy_mic  : '' }}</td>
+                      <td colspan="3" rowspan="2">MIC (ug/ml)</td>
+                      <td>{{ isset($isolate->site_isolate->azm_mic_operand) ? $isolate->site_isolate->azm_mic_operand  : '' }}{{ isset($isolate->site_isolate->azm_mic) ? $isolate->site_isolate->azm_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->cfm_mic_operand) ? $isolate->site_isolate->cfm_mic_operand  : '' }}{{ isset($isolate->site_isolate->cfm_mic) ? $isolate->site_isolate->cfm_mic  : '' }}</td>
+                      <td>{{ isset($isolate->site_isolate->cip_mic_operand) ? $isolate->site_isolate->cip_mic_operand  : '' }}{{ isset($isolate->site_isolate->cip_mic) ? $isolate->site_isolate->cip_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->cro_mic_operand) ? $isolate->site_isolate->cro_mic_operand  : '' }}{{ isset($isolate->site_isolate->cro_mic) ? $isolate->site_isolate->cro_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->gen_mic_operand) ? $isolate->site_isolate->gen_mic_operand  : '' }}{{ isset($isolate->site_isolate->gen_mic) ? $isolate->site_isolate->gen_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->nal_mic_operand) ? $isolate->site_isolate->nal_mic_operand  : '' }}{{ isset($isolate->site_isolate->nal_mic) ? $isolate->site_isolate->nal_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->spt_mic_operand) ? $isolate->site_isolate->spt_mic_operand  : '' }}{{ isset($isolate->site_isolate->spt_mic) ? $isolate->site_isolate->spt_mic  : '' }}</td>
+                      <td>{{ isset($isolate->site_isolate->tcy_mic_operand) ? $isolate->site_isolate->tcy_mic_operand  : '' }}{{ isset($isolate->site_isolate->tcy_mic) ? $isolate->site_isolate->tcy_mic  : '' }}</td>
 
                     </tr>
                     <tr align="center">
@@ -200,15 +196,14 @@
                     </tr>
                     <tr align="center">
                       <td colspan="3" rowspan="2">MIC (ug/ml)</td>
-                      <td>{{ isset($isolate->lab_isolate->azm_mic) ? $isolate->lab_isolate->azm_mic  : '' }}</td>
-                      <td> {{ isset($isolate->lab_isolate->cfm_mic) ? $isolate->lab_isolate->cfm_mic  : '' }}</td>
-                      <td>{{ isset($isolate->lab_isolate->cip_mic) ? $isolate->lab_isolate->cip_mic  : '' }}</td>
-                      <td> {{ isset($isolate->lab_isolate->cro_mic) ? $isolate->lab_isolate->cro_mic  : '' }}</td>
-                     
-                      <td> {{ isset($isolate->lab_isolate->gen_mic) ? $isolate->lab_isolate->gen_mic  : '' }}</td>
-                      <td> {{ isset($isolate->lab_isolate->nal_mic) ? $isolate->lab_isolate->nal_mic  : '' }}</td>
-                      <td> {{ isset($isolate->lab_isolate->spt_mic) ? $isolate->lab_isolate->spt_mic  : '' }}</td>
-                      <td>{{ isset($isolate->lab_isolate->tcy_mic) ? $isolate->lab_isolate->tcy_mic  : '' }}</td>
+                      <td>{{ isset($isolate->site_isolate->azm_mic_operand) ? $isolate->site_isolate->azm_mic_operand  : '' }}{{ isset($isolate->site_isolate->azm_mic) ? $isolate->site_isolate->azm_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->cfm_mic_operand) ? $isolate->site_isolate->cfm_mic_operand  : '' }}{{ isset($isolate->site_isolate->cfm_mic) ? $isolate->site_isolate->cfm_mic  : '' }}</td>
+                      <td>{{ isset($isolate->site_isolate->cip_mic_operand) ? $isolate->site_isolate->cip_mic_operand  : '' }}{{ isset($isolate->site_isolate->cip_mic) ? $isolate->site_isolate->cip_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->cro_mic_operand) ? $isolate->site_isolate->cro_mic_operand  : '' }}{{ isset($isolate->site_isolate->cro_mic) ? $isolate->site_isolate->cro_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->gen_mic_operand) ? $isolate->site_isolate->gen_mic_operand  : '' }}{{ isset($isolate->site_isolate->gen_mic) ? $isolate->site_isolate->gen_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->nal_mic_operand) ? $isolate->site_isolate->nal_mic_operand  : '' }}{{ isset($isolate->site_isolate->nal_mic) ? $isolate->site_isolate->nal_mic  : '' }}</td>
+                      <td> {{ isset($isolate->site_isolate->spt_mic_operand) ? $isolate->site_isolate->spt_mic_operand  : '' }}{{ isset($isolate->site_isolate->spt_mic) ? $isolate->site_isolate->spt_mic  : '' }}</td>
+                      <td>{{ isset($isolate->site_isolate->tcy_mic_operand) ? $isolate->site_isolate->tcy_mic_operand  : '' }}{{ isset($isolate->site_isolate->tcy_mic) ? $isolate->site_isolate->tcy_mic  : '' }}</td>
 
 
 
@@ -242,7 +237,7 @@
                    </tbody>
                  </table>
           
-                 <table  class="table table-condensed table-bordered small text-center" style="border: none; font-size: 8px">
+                 <table  class="table table-condensed table-bordered small text-center" style="border: none; font-size: 9px">
                   <tr>
                     <td style="border: none;"></td>
                     <td style="border: none;"></td>
@@ -252,8 +247,9 @@
                   <tr>
                    <td style="border: none;"> </td>
                     <td style="border: none;">Date Released: <br><br> {{ $date_now }} </td>
-                    <td style="border: none;">Verified By: <br><br> Manuel C. Jamoralin / Marietta M. Lagrada </td>
-                    <td style="border: none;">Noted By: <br><br> Sonia B. Sia, MD</td>
+                    <td style="border: none;">Performed By: <br><br> Manuel C. Jamoralin Jr.</td>
+                    <td style="border: none;">Verified By: <br><br> Agnettah M. Olorosa </td>
+                    <td style="border: none;">Approved By: <br><br> Sonia B. Sia, MD</td>
                   </tr>
                  </table>
                  <table style="border: none; font-size: 8px; padding: 1px;">
