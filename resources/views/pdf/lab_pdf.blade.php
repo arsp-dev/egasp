@@ -121,7 +121,7 @@
                         </tr>
                       <tr >
                         <td>Antibiotic</td>
-                        <td>Disk (ite)</td>
+                        <td>Disk (Site)</td>
                         <td>RIS (Site)</td>
                         <td>MIC (Site)</td>
                         <td>RIS (Site)</td>
